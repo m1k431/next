@@ -1,4 +1,4 @@
-This is a [mikael.gq](https://mikael.gq/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+This is [https://nextfolio.vercel.app/](https://nextfolio.vercel.app/) project.
 
 ## Getting Started
 
